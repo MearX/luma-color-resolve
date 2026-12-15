@@ -1,0 +1,22 @@
+/build/
+/dist/
+.DS_Store
+# Local-only footage review utilities
+/samples.sh
+/render.sh
+/preview.mjs
+/compare-motion.sh
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mxf
+*.rgba
+*.raw
+*.png
+*.jpg
+*.drp
+*.drt
+*.drx
+*.zip
+*.ofx.bundle/
